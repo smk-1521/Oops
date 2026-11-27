@@ -5,6 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mani Kumar Srinivasan — Full Stack Developer</title>
 <meta name="description" content="Full Stack Developer building accessible, production-grade web and mobile software — React, Laravel, Flutter, Node.js.">
+<link rel="canonical" href="https://manis-eta.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://manis-eta.vercel.app/">
+<meta property="og:title" content="Mani Kumar Srinivasan — Full Stack Developer">
+<meta property="og:description" content="Flutter · React · Laravel · Node.js. Built and run Aura Checkin, a Play Store attendance app with geofenced, offline-first check-in.">
+<meta property="og:image" content="https://manis-eta.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://manis-eta.vercel.app/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -400,13 +410,13 @@
   <section id="work" class="wrap">
     <div class="section-head" data-reveal>
       <p class="eyebrow">Highlight project</p>
-      <h2>An HRMS built from scratch</h2>
-      <p>What started as an attendance tracker is now growing into a full payroll platform — still in daily use by a real team.</p>
+      <h2>Aura Checkin — attendance people can trust</h2>
+      <p>An attendance app and HRMS I built from scratch, used daily by ~30 coaches and staff — now growing into a full payroll platform.</p>
     </div>
 
     <div class="highlight" data-reveal>
       <div class="highlight-top">
-        <h3>Employee Management &amp; Attendance System (HRMS)</h3>
+        <h3>Aura Checkin (Attendance &amp; HRMS)</h3>
         <div class="tags">
           <span class="tag">Flutter</span>
           <span class="tag">Laravel (Filament)</span>
@@ -416,13 +426,18 @@
         </div>
       </div>
       <ul>
-        <li>Deployed a <b>production-grade</b> employee management system for daily attendance, task tracking, and time monitoring — shipped to the Play Store.</li>
-        <li>Built a <b>Flutter mobile app</b> integrated with a <b>Laravel (Filament)</b> admin dashboard.</li>
+        <li>Shipped a <b>production</b> attendance app to the Play Store, used daily by ~30 coaches and staff — attendance, task tracking and time monitoring.</li>
+        <li>Built the <b>Flutter mobile app</b>, the <b>Laravel (Filament)</b> admin dashboard and the REST APIs connecting them.</li>
+        <li><b>Stopped proxy attendance</b>: evolved check-in from ID-only → selfie verification → geofenced check-in backed by a server-side location engine; off-site check-ins need approval, otherwise they're flagged.</li>
+        <li><b>Offline-first</b>: check-ins are stored on-device and synced when the network returns; selfies are compressed and resized before upload.</li>
         <li>Designed <b>role-based workflows</b> for managers to assign tasks, set deadlines, and approve submissions.</li>
         <li>Engineered check-in/check-out tracking with break monitoring and real-time time calculations.</li>
         <li>Automated email workflows for reminders, escalations, and daily EOD reporting.</li>
         <li>Now expanding into <b>full payroll processing</b>, with unified data models across attendance, leave, and pay.</li>
       </ul>
+      <div class="cta-row" style="margin-top:22px;">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.ableaura.aura_checkin" target="_blank" rel="noopener">View on Google Play ↗</a>
+      </div>
     </div>
 
     <div class="section-head" style="margin-top:64px;" data-reveal>
@@ -471,7 +486,7 @@
         <h4>Backend / Data</h4>
         <div class="tags">
           <span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">PHP (Laravel, Filament)</span>
-          <span class="tag">MongoDB</span><span class="tag">SQL Server</span><span class="tag">JWT Auth</span>
+          <span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">SQL Server</span><span class="tag">JWT Auth</span>
         </div>
       </div>
       <div class="skill-group" data-reveal style="--i:2">
@@ -492,15 +507,27 @@
     <div class="exp-card" data-reveal>
       <div class="exp-top">
         <h3>Full Stack Developer — Able Aura Technologies</h3>
-        <span>2023 — PRESENT · CHENNAI</span>
+        <span>AUG 2025 — PRESENT · CHENNAI</span>
       </div>
       <ul>
-        <li>Built reusable React components with Hooks, cutting code duplication by <b style="color:var(--ink); font-weight:500;">30%</b>.</li>
-        <li>Integrated RESTful APIs and managed JWT-based authentication for secure, real-time operations.</li>
-        <li>Optimized performance with code splitting and lazy loading for low-bandwidth environments.</li>
-        <li>Delivered a Flutter employee management app with a Laravel (Filament) backend, end-to-end to Play Store.</li>
+        <li>Own Aura Checkin end-to-end — build, release and production support for ~30 coaches and staff who check in daily.</li>
+        <li>Cut proxy attendance with selfie and geofenced check-in, backed by a server-side location engine.</li>
+        <li>Built offline-first check-in and on-device selfie compression for poor connectivity.</li>
+        <li>Built the Laravel/Filament admin panel — leads, scheduling, billing, dashboards — with automated email reports via Mailables + cron.</li>
         <li>Currently extending the HRMS from attendance tracking into a full payroll platform.</li>
-        <li>Contributed across Agile sprints — planning, reviews, delivery — using AI tools to speed up development without cutting corners.</li>
+      </ul>
+    </div>
+    <div class="exp-card" data-reveal style="margin-top:20px;">
+      <div class="exp-top">
+        <h3>Full Stack Developer Intern — Able Aura Technologies</h3>
+        <span>JUN 2024 — JUL 2025 · CHENNAI</span>
+      </div>
+      <ul>
+        <li>Built reusable React components with Hooks; integrated REST APIs with JWT-based authentication.</li>
+        <li>Improved load performance with code splitting and lazy loading for low-bandwidth environments.</li>
+        <li>Built accessibility-first React interfaces for Able Aura's platforms for children with disabilities.</li>
+        <li>Developed the first version of the Flutter attendance app with a Laravel (Filament) backend.</li>
+        <li>Worked in Agile sprints, using AI tools to speed up development without cutting corners.</li>
       </ul>
     </div>
   </section>
