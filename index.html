@@ -87,7 +87,8 @@ header{position:sticky; top:14px; z-index:60; padding:0 16px;}
 /* ---------- hero ---------- */
 .hero{display:grid; grid-template-columns:1.25fr .75fr; gap:40px; align-items:center; min-height:calc(100vh - 80px); padding-top:40px; padding-bottom:40px;}
 .hero .badge{margin-bottom:26px;}
-h1{font-size:clamp(46px,6.6vw,88px); line-height:1.0; letter-spacing:-0.04em; font-weight:800; margin:0 0 22px;}
+.greet{font-size:clamp(22px,2.4vw,30px); font-weight:600; color:var(--amber); margin:0 0 6px; letter-spacing:-0.01em;}
+h1{font-size:clamp(44px,6.2vw,84px); line-height:1.0; letter-spacing:-0.04em; font-weight:800; margin:0 0 22px;}
 .role{font-size:clamp(20px,2.2vw,28px); font-weight:600; color:var(--amber); margin:0 0 22px; letter-spacing:-0.01em;}
 .lede{font-size:18px; color:var(--muted); max-width:34em; margin:0 0 36px;}
 .lede strong{color:var(--ink); font-weight:600;}
@@ -449,7 +450,8 @@ footer{margin-top:120px; border-top:1px solid var(--line); padding-top:44px; ove
   <section class="wrap hero">
     <div>
       <span class="badge live">Available for work</span>
-      <h1><span class="amb">Vanakkam,</span><br>I'm Mani Kumar</h1>
+      <p class="greet">Hi, I'm</p>
+      <h1>Mani Kumar<br>Srinivasan</h1>
       <p class="role">Full Stack Developer — Laravel &amp; Flutter</p>
       <p class="lede">I'm a developer in Chennai who builds software people rely on every working day. I created <strong>Aura Checkin</strong>, an attendance app on Google Play used daily by about 30 coaches and staff, and the Laravel admin platform behind it.</p>
       <div class="btns">
